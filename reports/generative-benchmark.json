@@ -1,0 +1,58 @@
+{
+  "fraud": {
+    "vae_anomaly": {
+      "validation_pr_auc": 0.07024760354583066,
+      "test_pr_auc": 0.06143272902506555,
+      "test_roc_auc": 0.6824269113149847,
+      "precision": 0.08178438661710037,
+      "recall": 0.29333333333333333,
+      "threshold": 0.5906007289886475,
+      "review_rate": 0.09607142857142857
+    },
+    "gan_augmented_logistic": {
+      "validation_pr_auc": 0.025485268305604995,
+      "test_pr_auc": 0.023708325848614598,
+      "test_roc_auc": 0.4436990825688073,
+      "precision": 0.0,
+      "recall": 0.0,
+      "threshold": 0.09963147268785666,
+      "review_rate": 0.019285714285714285
+    },
+    "classical_champion": {
+      "validation_pr_auc": 0.11180156654407124,
+      "test_pr_auc": 0.1420139242537133,
+      "test_roc_auc": 0.7300941896024465,
+      "precision": 0.13924050632911392,
+      "recall": 0.29333333333333333,
+      "threshold": 0.08223100430866911,
+      "review_rate": 0.056428571428571425
+    },
+    "augmentation": {
+      "generated_rows": 600,
+      "training_rows": 8400,
+      "training_fraud_rows": 146,
+      "mean_standardized_feature_gap": 0.6347389702223709,
+      "note": "Class-conditioned GAN, not CTGAN; projection into observed training ranges does not ensure realistic joint distributions or privacy."
+    }
+  },
+  "forecast": {
+    "inflow": {
+      "mae": 47089.55390330729,
+      "classical_mae": 45828.69902405271,
+      "seasonal_naive_mae": 75230.19605384348,
+      "coverage_80": 0.68,
+      "pinball_p10": 10031.353675319167,
+      "pinball_p90": 11254.6393855963,
+      "test_days": 150
+    },
+    "outflow": {
+      "mae": 42183.66775979263,
+      "classical_mae": 41806.4862283675,
+      "seasonal_naive_mae": 69390.02252298327,
+      "coverage_80": 0.7,
+      "pinball_p10": 8972.42540600531,
+      "pinball_p90": 9321.588906279467,
+      "test_days": 150
+    }
+  }
+}

@@ -1,0 +1,1 @@
+Synthetic internal data lake demonstration only. In a real deployment, configure the lake connector with a read-only service account and a restricted prefix. Documents must be approved for ingestion. Access control, retention and audit requirements must be enforced before exposing a knowledge assistant to multiple users. This file is not a Citi policy.

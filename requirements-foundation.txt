@@ -1,0 +1,4 @@
+# Optional; install in a separate environment if dependency conflicts arise.
+chronos-forecasting>=1.5,<3
+timesfm[torch]>=2.0,<3
+ctgan>=0.11,<1

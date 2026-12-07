@@ -1,0 +1,9 @@
+{
+  "version": "3.0",
+  "automated_tests": {"passed": 28, "failed": 0, "command": "python -m pytest -q"},
+  "javascript_syntax": "passed (node --check)",
+  "browser_smoke": {"rendered_html": "passed using Chromium set_content", "dark_default_and_toggle": "passed", "local_document_indexing_and_retrieval": "passed", "BankGPT_knowledge_query": "passed", "fraud_investigation": "passed", "forecast_display": "passed", "connected_knowledge_index_and_query": "passed via FastAPI TestClient request interception", "direct_file_navigation_and_storage": "not verified due to browser environment restrictions", "live_CORS": "not verified"},
+  "backend_checks": ["PDF text and page citation", "persistent vector indexing", "deduplication and updates", "public-source summaries", "HTML parsing", "URL allowlist", "mocked public URL/PDF discovery", "local data lake", "token checks", "abstention and input guard", "mocked LLM citation ID validation", "automatic forecast routing"],
+  "not_verified": ["live Citi or regulatory URL fetch (network DNS unavailable)", "S3 or MinIO against real service", "Brave Search API", "live LLM API", "neural model downloads or reranker", "Docker runtime", "direct file origin CORS"],
+  "data_scope": "Fraud and forecasting are synthetic. Three seed knowledge entries are source-attributed public summaries, not full downloaded documents. No Citi internal data. No v3 real-world model or agent performance claims."
+}

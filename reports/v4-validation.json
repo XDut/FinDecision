@@ -1,0 +1,10 @@
+{
+  "automated_tests": {"passed": 34, "failed": 0},
+  "trained_models": ["PyTorch VAE", "custom class-conditioned GAN", "GAN-augmented logistic regression", "joint Gaussian GRU"],
+  "data": "Synthetic fraud and financial time series; inherited public-source knowledge summaries",
+  "browser": {"offline_lab": "passed", "connected_lab_via_TestClient_fetch_bridge": "passed", "theme_switch": "passed", "foundation_disabled_message": "passed"},
+  "optional_foundation": "Chronos and TimesFM adapter output shape tests with mocks only; no downloaded weights",
+  "ctgan": "Optional experiment code only, not executed",
+  "qlora": "Optional starter, not executed",
+  "limitations": ["No direct browser file navigation or live CORS verified", "No live third-party API credentials or external site synchronization verified", "No enterprise access or production banking security", "Generative fraud challengers underperform classical classifier on synthetic data", "GRU intervals undercovered; not calibrated liquidity risk probabilities"]
+}

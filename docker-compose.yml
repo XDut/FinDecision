@@ -1,0 +1,12 @@
+services:
+  findecision:
+    build: .
+    ports:
+      - "127.0.0.1:8000:8000"
+    volumes:
+      - ./runtime:/app/runtime
+      - ./data/lake-example:/app/data/lake-example:ro
+    environment:
+      KNOWLEDGE_DB: /app/runtime/knowledge.sqlite3
+      KNOWLEDGE_LAKE_DIR: /app/data/lake-example
+    # For optional providers, add environment values from your local secret store.
